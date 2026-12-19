@@ -1,6 +1,14 @@
 {
   "posts": [
     {
+      "slug": "tutorials/doordash-blog-write-up",
+      "title": "The Doordash Hack and What it Means for You",
+      "path": "blog/tutorials/Doordash Blog Write Up.md",
+      "category": "tutorials",
+      "date": "2026-12-12",
+      "tags": []
+    },
+    {
       "slug": "tutorials/vtuber-opsec-basics",
       "title": "Vtuber Opsec Basics",
       "path": "blog/tutorials/Vtuber Opsec Basics.md",
