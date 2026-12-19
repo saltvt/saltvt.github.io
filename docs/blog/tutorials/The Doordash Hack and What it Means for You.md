@@ -1,6 +1,4 @@
-**Date:** 2026-12-08
-**Subject:** [[Blogs]]  [[Cybersecurity]]
-<u><b>Summary</b></u> 
+# Summary
 
 As you may know Doordash has disclosed a breach and it's in the news right now. What hasn't been widely reported is that this is the SECOND confirmed breach that has happened in just over a year. The first incident was detected on October 25, 2025 and was a social engineering attack on a doordash employee, with users notified in November of that year. This current breach is separate. In their December 3rd disclosure, Doordash said attackers spent from October 22nd to November 25th probing their systems for weaknesses and used automated AI tools to exploit a vulnerability. This vulnerability exposed a vector for not only customer data but also contractor data(dashers).
 
